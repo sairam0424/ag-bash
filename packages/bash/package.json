@@ -201,7 +201,7 @@
     "isomorphic-git": "^1.38.6",
     "minimatch": "^11.0.1",
     "modern-tar": "^0.7.3",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "quickjs-emscripten": "^0.32.0",
     "re2js": "^1.2.1",
     "seek-bzip": "^2.0.0",
