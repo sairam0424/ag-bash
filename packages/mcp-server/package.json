@@ -46,12 +46,12 @@
   },
   "optionalDependencies": {
     "@ag-bash/browser": "workspace:*",
-    "@mongodb-js/zstd": "^7.0.0",
-    "node-liblzma": "^2.0.3"
+    "@mongodb-js/zstd": "^8.0.0",
+    "node-liblzma": "^5.2.0"
   },
   "devDependencies": {
-    "esbuild": "^0.27.2",
-    "typescript": "^5.9.3",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.0.5"
   },
   "engines": {
