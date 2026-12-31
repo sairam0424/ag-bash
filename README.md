@@ -203,6 +203,12 @@ See the [CHANGELOG](./CHANGELOG.md) for detailed release notes.
 
 ---
 
+## Credits
+
+Ag-Bash is derived from [just-bash](https://github.com/vercel-labs/just-bash) by Vercel Labs (Copyright 2025 Vercel Inc., Apache-2.0) and has been modified from the original. See [NOTICE](./NOTICE).
+
+---
+
 ## 📜 License
 
 Apache-2.0
